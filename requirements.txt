@@ -1,0 +1,14 @@
+# SpillGATE Python dependencies
+# Install with:  pip install -r requirements.txt
+
+torch>=2.0
+torch-geometric>=2.4
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+biopython>=1.80
+filelock>=3.9
+
+# Required by esm_preprocess.py (ESM-2 embedding extraction)
+fair-esm>=2.0

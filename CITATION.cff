@@ -1,0 +1,11 @@
+# Citation metadata for SpillGATE.
+# TODO: author list, DOI, journal and release date will be updated upon publication.
+
+cff-version: 1.2.0
+message: "If you use SpillGATE in your work, please cite the accompanying manuscript (citation details will be updated upon publication)."
+title: "Evolutionary proximity labels and graph neural networks identify sequence signatures associated with influenza A host transitions"
+authors:
+  - family-names: "Ding"
+    given-names: "Xiao"
+version: 1.0.0
+date-released: "2026-12-21"

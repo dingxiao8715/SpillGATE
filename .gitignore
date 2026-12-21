@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model checkpoints, embeddings, tensors and parsed-graph caches
+*.pt
+*.pth
+*.pkl
+*.lock
+outputs*/
+cache/
+
+# Exception: small demo embeddings under example_data/ may be committed
+!example_data/**/*.pt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
